@@ -1,0 +1,7 @@
+# Arquivos compilados
+*.class
+
+# Pastas de IDEs (se for usar IntelliJ, Eclipse ou VS Code)
+.idea/
+.vscode/
+*.iml
